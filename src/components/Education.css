@@ -1,0 +1,28 @@
+.education-section {
+  padding-bottom: 2rem;
+}
+
+.edu-icon-wrap {
+  color: var(--text-muted);
+}
+
+.edu-achievements {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.3rem;
+}
+
+.achievement-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+.achievement-item svg {
+  color: var(--accent-green-text);
+  flex-shrink: 0;
+}
